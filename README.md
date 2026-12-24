@@ -4,6 +4,10 @@ Give each coding agent a local Git worktree, app port, Postgres instance, and pr
 
 Git worktrees separate the code. They don't stop two agents from fighting over port 3000 or migrating the same database. `aw` gives every worktree its own of each.
 
+![Creating two workspaces with aw. Each gets its own branch, folder and port, and both apps run at once.](docs/demo.gif)
+
+The recording has Postgres turned off. With it on, each workspace also gets its own database port:
+
 ```console
 $ aw create checkout --start && aw create search --start
 $ aw list
