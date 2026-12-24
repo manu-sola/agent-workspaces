@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "workspaceDirectory": "../my-app.workspaces",
+  "app": {
+    "command": ["npm", "run", "dev"],
+    "readyTimeoutSeconds": 30
+  },
+  "database": {
+    "enabled": true
+  },
+  "ports": {
+    "appStart": 3100,
+    "databaseStart": 55432
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "agent-workspaces-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated local Git, app, and Postgres environments for parallel coding agents.",
+  "bin": { "aw": "./bin/aw.js" },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:docker": "AW_TEST_DOCKER=1 node --test test/docker.test.js",
+    "check": "node --check bin/aw.js && node --check src/cli.js && node --check src/workspaces.js && node --check src/runner.js",
+    "demo": "node examples/node-app/server.js"
+  },
+  "license": "MIT"
+}
